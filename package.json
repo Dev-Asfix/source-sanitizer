@@ -1,0 +1,60 @@
+{
+  "name": "source-sanitizer",
+  "displayName": "Source Sanitizer",
+  "description": "Detect and remove unwanted characters from source code, including emojis and problematic Unicode symbols.",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.125.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "source-sanitizer.scan",
+        "title": "Scan Source for Unwanted Characters",
+        "category": "Source Sanitizer"
+      },
+      {
+        "command": "source-sanitizer.clean",
+        "title": "Remove Unwanted Characters",
+        "category": "Source Sanitizer"
+      },
+      {
+        "command": "source-sanitizer.report",
+        "title": "Generate Character Report",
+        "category": "Source Sanitizer"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "source-sanitizer.scan",
+        "key": "ctrl+shift+u",
+        "mac": "cmd+shift+u",
+        "when": "editorTextFocus"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "source-sanitizer.scan",
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "@types/vscode": "^1.125.0",
+    "typescript": "^5.9.3"
+  }
+}
