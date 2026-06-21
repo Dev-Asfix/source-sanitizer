@@ -1,71 +1,112 @@
-# mi-limpiador-emojis README
+# Source Sanitizer
 
-This is the README for your extension "mi-limpiador-emojis". After writing up a brief description, we recommend including the following sections.
+A Visual Studio Code extension that helps developers detect, inspect, and remove unwanted characters from source code files.
+
+Source Sanitizer is designed to keep codebases clean by identifying emojis and other problematic Unicode characters that may affect readability, consistency, or development workflows.
 
 ## Features
 
-Describe specific features of your extension including screenshots of your extension in action. Image paths are relative to this README file.
+- Detect unwanted characters in source code
+- Scan the active editor file
+- Review detected characters before removal
+- Remove selected characters
+- Remove all detected characters in a single action
+- Generate character reports
+- Context menu integration
+- Keyboard shortcut support
 
-For example if there is an image subfolder under your extension project workspace:
+## Installation
 
-\!\[feature X\]\(images/feature-x.png\)
+### From VS Code Marketplace
 
-> Tip: Many popular extensions utilize animations. This is an excellent way to show off your extension! We recommend short, focused animations that are easy to follow.
+1. Open Visual Studio Code
+2. Go to Extensions
+3. Search for "Source Sanitizer"
+4. Click Install
+
+### From Source
+
+```bash
+git clone https://github.com/Dev-Asfix/source-sanitizer.git
+cd source-sanitizer
+npm install
+npm run compile
+```
+
+## Usage
+
+### Scan a File
+
+1. Open a source file
+2. Press `Ctrl + Shift + U`
+3. Review the detected characters
+
+### Remove Characters
+
+1. Run:
+
+```text
+Source Sanitizer: Remove Unwanted Characters
+```
+
+2. Confirm the action
+
+### Generate a Report
+
+Run:
+
+```text
+Source Sanitizer: Generate Character Report
+```
+
+A notification will display the total number of detected characters.
+
+## Commands
+
+| Command                                      | Description                |
+| -------------------------------------------- | -------------------------- |
+| Source Sanitizer: Scan Source                | Scan the current file      |
+| Source Sanitizer: Remove Unwanted Characters | Remove detected characters |
+| Source Sanitizer: Generate Character Report  | Generate a summary report  |
+
+## Keyboard Shortcuts
+
+| Shortcut         | Action            |
+| ---------------- | ----------------- |
+| Ctrl + Shift + U | Scan current file |
 
 ## Requirements
 
-If you have any requirements or dependencies, add a section describing those and how to install and configure them.
+- Visual Studio Code 1.125.0 or later
 
-## Extension Settings
+## Development
 
-Include if your extension adds any VS Code settings through the `contributes.configuration` extension point.
+```bash
+npm install
+npm run compile
+```
 
-For example:
+Press `F5` to launch a new Extension Development Host.
 
-This extension contributes the following settings:
+## Roadmap
 
-* `myExtension.enable`: Enable/disable this extension.
-* `myExtension.thing`: Set to `blah` to do something.
+Future improvements may include:
 
-## Known Issues
+- Workspace-wide scanning
+- Advanced Unicode detection
+- Invisible character detection
+- Custom sanitization rules
+- Exportable reports
 
-Calling out known issues can help limit users opening duplicate issues against your extension.
+## Contributing
 
-## Release Notes
+Contributions, bug reports, and feature requests are welcome.
 
-Users appreciate release notes as you update your extension.
+1. Fork the repository
+2. Create a feature branch
+3. Commit your changes
+4. Open a pull request
 
-### 1.0.0
+## License
 
-Initial release of ...
-
-### 1.0.1
-
-Fixed issue #.
-
-### 1.1.0
-
-Added features X, Y, and Z.
-
----
-
-## Following extension guidelines
-
-Ensure that you've read through the extensions guidelines and follow the best practices for creating your extension.
-
-* [Extension Guidelines](https://code.visualstudio.com/api/references/extension-guidelines)
-
-## Working with Markdown
-
-You can author your README using Visual Studio Code. Here are some useful editor keyboard shortcuts:
-
-* Split the editor (`Cmd+\` on macOS or `Ctrl+\` on Windows and Linux).
-* Toggle preview (`Shift+Cmd+V` on macOS or `Shift+Ctrl+V` on Windows and Linux).
-* Press `Ctrl+Space` (Windows, Linux, macOS) to see a list of Markdown snippets.
-
-## For more information
-
-* [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
-* [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
-
-**Enjoy!**
+MIT License

@@ -1,7 +1,6 @@
-// src\commands\buscarEmojis.ts
 import { EmojiPanel } from "../panels/EmojiPanel";
 
-export function registerBuscarEmojis() {
+export function registerScan() {
   return async () => {
     EmojiPanel.createOrShow();
   };

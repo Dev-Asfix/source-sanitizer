@@ -1,8 +1,9 @@
-// src\core\types.ts
 import * as vscode from "vscode";
 
-export interface EmojiMatch {
+export interface CharacterMatch {
   texto: string;
+  ruleId: string;
+  ruleLabel: string;
   linea: number;
   caracter: number;
   inicio: number;
@@ -14,7 +15,7 @@ export interface EmojiMatch {
 export interface PanelMessage {
   type: string;
   indices?: number[];
-  emojis?: EmojiMatch[];
+  matches?: CharacterMatch[];
   total?: number;
   mensaje?: string;
 }
